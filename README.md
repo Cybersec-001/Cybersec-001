@@ -1,37 +1,29 @@
-# Hi, I'm Deepak Tiwari
+![Intro](./assets/hero.svg?v=1)
 
-**Python developer focused on backend and security-minded web applications.**
-MCA student · Open to internships and entry-level backend roles.
+![About](./assets/about-life.svg?v=1)
 
-## About me
+![Stack](./assets/stack.svg?v=1)
 
-- I build web applications in Python - Flask today, FastAPI and Django in my toolkit - with a security-first mindset from my cybersecurity background.
-- Comfortable across the stack: React on the frontend, SQL databases, and Linux for deployment.
-- I like owning a project end to end: data model, API, auth, and a clean README.
+![ID](./assets/id-dashboard.svg?v=1)
 
-## Featured projects
+![Connect](./assets/connect.svg?v=1)
 
-- **[ReconX](https://github.com/Cybersec-001/ReconX)** - Web-based OSINT intelligence dashboard (Flask, SQLite): WHOIS, crt.sh subdomain enumeration, Shodan host data, Wayback Machine history and PDF reports, with user accounts, an admin panel and rate limiting.
-- **[Password Manager](https://github.com/Cybersec-001/password-manager)** - Desktop password manager (Python, Tkinter) with Fernet authenticated encryption and automatic key bootstrap.
-- **[Cyberfolio](https://github.com/Cybersec-001/-cyberfolio)** - My personal portfolio site: static HTML/CSS/JS with Tailwind, Typed.js and a Canvas matrix effect.
+## Things I've built
 
-## Tech stack
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| **[ReconX](https://github.com/Cybersec-001/ReconX)** · [Live](https://reconx-rxy3.onrender.com/) | OSINT intelligence dashboard: WHOIS, crt.sh subdomains, Shodan host data, Wayback history, PDF reports | Flask · SQLite |
+| **[SecureAuth API](https://github.com/Cybersec-001/secureauth-api)** | Authentication API: JWT with refresh rotation, RBAC, rate limiting, full test suite | FastAPI · PostgreSQL · Docker |
+| **[Knowverse](https://cybersec-001.github.io/knowverse/)** | Learning app that turns long videos into notes - Next.js demo live, Node + Postgres backend | Next.js · Node · PostgreSQL |
+| **PhishLens** (private) | Phishing URL detector with a trained ML model and explainable URL signals | FastAPI · scikit-learn |
+| **Secure File Vault** (private) | Local file vault: AES-256-GCM encryption at rest, argon2id hashing, per-file passwords | Flask |
+| **[Password Manager](https://github.com/Cybersec-001/password-manager)** | Desktop password manager with Fernet authenticated encryption | Python · Tkinter |
 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![FastAPI](https://img.shields.io/badge/fastapi-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/react-%2361DAFB.svg?style=for-the-badge&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/postgresql-%23336791.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/linux-%23FCC624.svg?style=for-the-badge&logo=linux&logoColor=black)
-![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
+More in the repos: Chatly (real-time chat), SpamShield (SMS spam classifier), Shorty (URL shortener), Expense Tracker API, Uptimer (uptime monitor with CI/CD).
 
-## GitHub stats
+## Let's connect
 
-![](https://github-readme-stats.shion.dev/api?username=Cybersec-001&theme=vue&hide_border=true&include_all_commits=false&count_private=false)
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Cybersec-001&theme=vue&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
-
-## Connect
-
-- LinkedIn: [deepak-tiwari01](https://www.linkedin.com/in/deepak-tiwari01)
-- Email: deepaktiwari.cybersec@gmail.com
+- LinkedIn: [linkedin.com/in/deepak-tiwari01](https://www.linkedin.com/in/deepak-tiwari01)
+- GitHub: [@Cybersec-001](https://github.com/Cybersec-001)
+- Email: [deepaktiwari.cybersec@gmail.com](mailto:deepaktiwari.cybersec@gmail.com)
+- Portfolio: [cybersec-001.github.io/-cyberfolio](https://cybersec-001.github.io/-cyberfolio/)
