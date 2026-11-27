@@ -19,6 +19,7 @@
 | **Secure File Vault** (private) | Local file vault: AES-256-GCM encryption at rest, argon2id hashing, per-file passwords | Flask |
 | **[Password Manager](https://github.com/Cybersec-001/password-manager)** | Desktop password manager with Fernet authenticated encryption | Python · Tkinter |
 | **[Samachar](https://github.com/Cybersec-001/samachar)** · [Live](https://samachar-smoky.vercel.app) | Hindi + English current affairs app with categories, bookmarks and search | Flutter · Dart · Provider |
+| **[envguard](https://github.com/Cybersec-001/envguard)** | CLI that catches env var drift (code vs .env.example) and leaked secrets before they ship | Python · zero dependencies |
 | **[Mera Bharat](https://github.com/Cybersec-001/mera-bharat)** | Travel tour website with online booking, contact forms and a password-protected admin panel | Node.js · Express · SQLite |
 
 More in the repos: Chatly (real-time chat), SpamShield (SMS spam classifier), Shorty (URL shortener), Expense Tracker API, Uptimer (uptime monitor with CI/CD).
