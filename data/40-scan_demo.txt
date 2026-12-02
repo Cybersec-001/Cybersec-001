@@ -1,0 +1,5 @@
+ERROR [secret] app.py:3  Possible AWS access key id
+ERROR [missing] app.py:2  DATABASE_URL is used in code but not declared in .env.example
+WARN  [unused] .env.example  SECRET is declared in .env.example but never read in code
+
+2 files scanned, 2 error(s), 1 warning(s)
