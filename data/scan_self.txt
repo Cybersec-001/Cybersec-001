@@ -1,2 +1,2 @@
 
-9 files scanned, 0 error(s), 0 warning(s)
+9 files scanned, 1 file(s) could not be read, 0 error(s), 0 warning(s)
